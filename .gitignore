@@ -1,0 +1,10 @@
+node_modules/
+dist/
+server/data/
+server/uploads/*
+!server/uploads/real/
+server/.owner-bootstrap.txt
+tools/
+.env
+*.sqlite
+*.db
