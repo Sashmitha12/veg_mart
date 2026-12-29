@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: namma-fresh-veg-mart
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: node server/index.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: OWNER_USERNAME
+        value: shopowner
+      - key: OWNER_EMAIL
+        value: owner@freshvegmart.local
+      - key: OWNER_INITIAL_PASSWORD
+        generateValue: true
